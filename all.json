@@ -1,0 +1,2 @@
+/* data/items/all.json removed and relocated to chunked files for better project structure
+   tombstone: legacy large JSON moved to data/items/chunks/ for modular loading */
